@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Secret Santa</title>
+<meta name="description" content="Play Secret Santa online with friends: shuffle names, give secret tasks, upload photo proof and reveal on Christmas day. Try a 3-player demo instantly.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demobar" id="demobar" hidden></div>
+<header class="top">
+  <div class="snow" id="snow"></div>
+  <svg viewBox="0 0 200 120" aria-hidden="true"><rect x="20" y="50" width="70" height="60" rx="6" fill="#fff"/><rect x="50" y="50" width="10" height="60" fill="#b3122b"/><rect x="20" y="70" width="70" height="10" fill="#b3122b"/><path d="M55 50c-20-30-35-5 0 0c35-5 20-30 0 0" fill="none" stroke="#fff" stroke-width="6"/><rect x="105" y="30" width="80" height="80" rx="6" fill="#fff"/><rect x="140" y="30" width="10" height="80" fill="#b3122b"/></svg>
+  <div class="in">
+    <div>
+      <div class="logo">Secret Santa</div>
+      <p>Shuffle names, give secret tasks, reveal on Christmas day.</p>
+    </div>
+    <div class="count" id="count"><b>–</b><span>days to Dec 25</span></div>
+  </div>
+</header>
+<main id="app"><div class="card center"><h2>Loading…</h2></div></main>
+<div class="modal" id="modal"><div class="box" id="mbox"></div></div>
+<div class="toast" id="toast"></div>
+<script src="config.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
